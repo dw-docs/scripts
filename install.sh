@@ -7,7 +7,7 @@ set -euo pipefail
 APP_NAME="DWdocs"
 INSTALL_DIR="/usr/local/bin"
 INSTALL_PATH="${INSTALL_DIR}/${APP_NAME}"
-BASE_URL="https://raw.githubusercontent.com/daniel-winter0/dwdocs/main/release"
+BASE_URL="https://raw.githubusercontent.com/dw-docs/dwdocs/main/release"
 
 echo "Installing ${APP_NAME}..."
 
